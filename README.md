@@ -491,9 +491,9 @@ A: Yes, all calls are recorded and sent to you via Telegram for quality assuranc
 
 **need help to install in your system/vps, buy a script or subscribe to a membership?**
 
-💬 Contact: [@backuplustx](https://t.me/backuplustx) & [@ccidxx](https://t.me/ccidxx)
+💬 Contact: [@backuplustx](https://t.me/@AiOpsDev) & [@AiOpsDev](https://t.me/@AiOpsDev)
 
-            or email to irichard84[at]proton.me
+            or via WhatsApp (513) 331-0492
 
 ---
 
